@@ -31,11 +31,14 @@ PART_PLAYER = [
 PRINT_TURN = [
         'It is {}\'s turn to make a guess.']
 
+MESSAGE_RESET = [
+        'Okay, I will start a new game now. Note that I am not your servant, though.']
+
 MESSAGE_SNEAK = [
         'What do I do with this? You ought to make guesses publicly.']
 
 MESSAGE_HELP = [
-        'It\'s super simple! Just make guesses using !<any single letter> on your turns.']
+        'Commands: !help to show this, !reset to start a new game, !quit to just make me sod off, !<letter> to make a guess.']
 
 MESSAGE_UNKNOWN = [
         'I did not understand what you blabbed.']

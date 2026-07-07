@@ -12,6 +12,8 @@ class Client(pydle.Client):
         await self.join(CHANNEL)
 
     async def on_message(self, target, source, message):
+        #print('[debug]', '[client]', 'from {} to {}: {}'.format(source, target, message))
+
         if source == self.nickname:
             return
 
@@ -29,6 +31,9 @@ class Client(pydle.Client):
                 await self.do_guess(nick, text)
             else: # target == self.nickname
                 await self.message(nick, pick(MESSAGE_SNEAK))
+        elif text == 'reset':
+            await self.message(nick, pick(MESSAGE_RESET))
+            await self.do_start()
         elif text == 'quit':
             await self.part(CHANNEL, text)
             await self.quit(text)
