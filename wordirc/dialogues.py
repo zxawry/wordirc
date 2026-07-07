@@ -1,5 +1,5 @@
 JOIN_TOPIC = [
-        'Well, nothing too fancy here! You can just play a simple hangman. Make guesses using !<any letter> or use !help if you need some.']
+        'Well, nothing too fancy here! You can just play a simple hangman. Make guesses using !<letter> or use !help if you need some.']
 
 JOIN_PLAYER = [
         'Welcome back! I think we know each other from before.']
@@ -20,7 +20,7 @@ START_INFORM = [
         'You are assigned {} chances.']
 
 START_READY = [
-        'Well, hands off yer dicks and cunts, for a new game has begun!']
+        'Well, hands off yer pipes and mugs, for a new game has begun!']
 
 PART_UNKNOWN = [
         'They are better gone.']
@@ -50,7 +50,7 @@ GUESS_TURN = [
         'It\'s not your turn, yet!']
 
 GUESS_BURNT = [
-        'You limp fuck have zero chances, stop begging!',
+        'You have zero chances, stop begging!',
         'No chances left for you and I am running no charity business here!',
         'You\'ve driven me all nuts with your lame guesses already, so no more.']
 
