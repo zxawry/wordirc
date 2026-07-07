@@ -3,20 +3,13 @@ import random
 from wordirc.constants import *
 
 def draw(box):
-    top = TLC
-    mid = VS
-    bot = BLC
-
-    cnt = len(box)
+    mid = str()
 
     for idx, txt in enumerate(box):
-        sym = txt if txt != None else ' '
+        sym = txt if txt != None else '_'
+        mid += sym + ' '
 
-        top += (3 * HS) + (TE if idx < cnt - 1 else TRC)
-        mid += ' ' + sym + ' ' + VS
-        bot += (3 * HS) + (BE if idx < cnt - 1 else BRC)
-
-    return '\n'.join([top, mid, bot])
+    return mid
 
 def rand():
     with open(WORDS) as words:
